@@ -1,5 +1,5 @@
 {% set name = "pybv" %}
-{% set version = "0.9.0" %}
+{% set version = "1.0.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 42d69939132f7e48057156ecece21ed73efc19d8e4c9eec4ee42654a9da57569
+  sha256: 17762ea5ebf6bc8ac15533d46ae567541beb8abac59c0932ff67dcbcaf05f790
 
 build:
   noarch: python
